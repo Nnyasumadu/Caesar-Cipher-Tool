@@ -1,0 +1,8 @@
+# Compiled executable
+*.exe
+
+# Object files
+*.o
+
+# VS Code workspace settings
+.vscode/
